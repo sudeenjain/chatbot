@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhimo Technologies Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Floating Chat Button -->
+    <div id="chat-button" class="chat-button">
+        <div class="pulse-ring"></div>
+        <i class="fas fa-comment-alt"></i>
+    </div>
+
+    <!-- Chat Window -->
+    <div id="chat-window" class="chat-window hidden">
+        <div class="chat-header">
+            <div class="bot-info">
+                <div class="bot-avatar-container">
+                    <div class="bot-avatar">
+                        <img src="https://ui-avatars.com/api/?name=Astra&background=0D8ABC&color=fff" alt="Astra">
+                        <span class="online-indicator"></span>
+                    </div>
+                </div>
+                <div class="bot-details">
+                    <h3>Abhi bot</h3>
+                    <p>Abhimo AI Assistant</p>
+                </div>
+            </div>
+            <div class="header-actions">
+                <button id="theme-toggle" class="header-btn" title="Toggle Theme"><i class="fas fa-moon"></i></button>
+                <button id="sound-toggle" class="header-btn"><i class="fas fa-volume-up"></i></button>
+                <button id="minimize-chat" class="header-btn"><i class="fas fa-minus"></i></button>
+            </div>
+        </div>
+
+        <div id="chat-messages" class="chat-messages">
+            <!-- Messages will be injected here -->
+        </div>
+
+        <div id="suggestion-container" class="suggestion-container">
+            <!-- Suggestion buttons will be injected here -->
+        </div>
+
+        <div class="chat-input-area">
+            <div class="input-wrapper">
+                <input type="text" id="user-input" placeholder="Type a message..." autocomplete="off">
+                <button id="mic-btn" class="mic-btn" title="Voice Input">
+                    <i class="fas fa-microphone"></i>
+                </button>
+                <button id="send-btn" class="send-btn">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="chat-footer">
+            Powered by Abhimo Technologies
+        </div>
+    </div>
+
+    <!-- Sound Effects (Optional placeholders) -->
+    <audio id="msg-received-sound" src="https://assets.mixkit.co/active_storage/sfx/2354/2354-preview.mp3"></audio>
+    <audio id="msg-sent-sound" src="https://assets.mixkit.co/active_storage/sfx/2358/2358-preview.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
