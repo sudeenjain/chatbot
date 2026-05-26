@@ -450,10 +450,10 @@ function showOnboardingForm() {
             <input type="text" id="ob-name" placeholder="Full Name" style="width:100%; padding:12px; margin: 10px 0; border-radius:8px; border:1px solid var(--border-soft); background:var(--input-bg); color:var(--text-primary);">
             <div class="input-error" id="name-error"></div>
             
-            <input type="email" id="ob-email" placeholder="Enter Gmail (e.g., example@gmail.com)" style="width:100%; padding:12px; margin: 10px 0; border-radius:8px; border:1px solid var(--border-soft); background:var(--input-bg); color:var(--text-primary);">
+            <input type="email" id="ob-email" placeholder="Enter Gmail" style="width:100%; padding:12px; margin: 10px 0; border-radius:8px; border:1px solid var(--border-soft); background:var(--input-bg); color:var(--text-primary);">
             <div class="input-error" id="email-error"></div>
             
-            <input type="tel" id="ob-phone" placeholder="Enter 10-digit mobile (e.g., 9876543210)" style="width:100%; padding:12px; margin: 10px 0; border-radius:8px; border:1px solid var(--border-soft); background:var(--input-bg); color:var(--text-primary);">
+            <input type="tel" id="ob-phone" placeholder="Enter 10-digit mobile" style="width:100%; padding:12px; margin: 10px 0; border-radius:8px; border:1px solid var(--border-soft); background:var(--input-bg); color:var(--text-primary);">
             <div class="input-error" id="phone-error"></div>
             
             <button class="action-btn" style="width:100%; margin-top:15px; padding:12px;" onclick="handleOnboarding()">Start Chatting</button>
